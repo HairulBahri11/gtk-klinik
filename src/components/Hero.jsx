@@ -18,9 +18,10 @@ export default function Hero() {
               <span className="text-teal-500">Dini</span>
             </h1>
             <p className="text-lg text-slate-600 leading-relaxed mb-8">
-              Klinik spesialis yang menghadirkan layanan pemeriksaan, asesmen,
-              dan terapi komprehensif oleh tim ahli profesional demi mendukung
-              masa depan cerah buah hati Anda.
+              Klinik spesialis yang menghadirkan layanan pemeriksaan,
+              asesmen, dan terapi komprehensif oleh tim ahli profesional.
+              Klinik GTK dikelola oleh <strong>PT Cahaya Tunas Medika</strong>,
+              demi mendukung masa depan cerah buah hati Anda.
             </p>
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a

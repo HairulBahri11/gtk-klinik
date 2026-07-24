@@ -20,7 +20,7 @@ export default function Footer({ onOpenPrivacy, onOpenTerms }) {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-slate-500">
-          <p>&copy; 2026 Klinik GTK Jombang. Seluruh Hak Cipta Dilindungi.</p>
+          <p>&copy; 2026 PT Cahaya Tunas Medika — Graha Tumbuh Kembang (Klinik GTK)</p>
           <p>Kepatuhan Regulasi Medis & Perlindungan Data Pasien Berdasarkan Hukum Indonesia.</p>
         </div>
       </div>
